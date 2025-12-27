@@ -1,4 +1,9 @@
 @import "tailwindcss";
+@layer base {
+  input {
+    @apply border;
+  }
+}
 
 :root {
   --background: #ffffff;

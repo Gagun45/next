@@ -1,8 +1,8 @@
+import {AddNewCarForm} from "@/components/forms/AddNewCarForm";
+
 const AddNewCarPage = () => {
   return (
-    <div>
-      AddNewCarPage
-    </div>
+      <AddNewCarForm/>
   );
 };
 
